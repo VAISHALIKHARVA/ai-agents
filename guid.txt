@@ -1,23 +1,12 @@
 source env/bin/activate
-uvicorn main:app --reload
-source env/bin/activate && uvicorn main:app --reload
-
-uvicorn main:app --reload --port 8000
-
 
 python3 -m venv env
 pip install fastapi uvicorn
 
-uvicorn main:app --reload
-
 pip install -r requirements.txt
 pip freeze > requirements.txt
-source env/bin/activate && uvicorn main:app --reload
 
-
-pip install python-multipart (python-multipart==0.0.12)
-
-env\Scripts\activate && uvicorn main:app --reload
+env\Scripts\activate && streamlit run main.py
 
 [GIT]
 Angular-Web-Technology/veggies-fastapi

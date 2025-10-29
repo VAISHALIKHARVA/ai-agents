@@ -1,0 +1,4 @@
+# User files - excluded from version control
+*
+!.gitignore
+!README.md
